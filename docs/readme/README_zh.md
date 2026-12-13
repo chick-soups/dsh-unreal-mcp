@@ -31,7 +31,7 @@ dsh plugin --profile <profile> add github:chick-soups/dsh-unreal-mcp
 
 Electron 应用独占 desktop profile；CLI 会拒绝针对它执行的任何命令，包括只读命令。桌面端请使用图形界面操作。
 
-bundle 的 `cordis.patch.yml` 会自动插入所需的两行配置：`unreal-mcp-plugin`（本插件宿主端）和 `dsh-unreal-mcp`（DSH 官方 MCP 客户端，随 DSH 一起提供）。要求 DSH 版本 `>=0.2.0`。
+bundle 的 `cordis.patch.yml` 会自动插入所需的两行配置：`unreal-mcp-plugin`（本插件宿主端）和 `dsh-unreal-mcp`（DSH 官方 MCP 客户端，随 DSH 一起提供）。要求 DSH 版本 `>=0.2.0 <0.3.0-0 || >=0.3.0-rc.1`。
 
 ## 使用方法
 

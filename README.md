@@ -28,7 +28,7 @@ dsh plugin --profile <profile> add github:chick-soups/dsh-unreal-mcp
 
 The Electron app owns the desktop profile; the CLI refuses every command against it, including read-only ones. Use the GUI for desktop.
 
-The bundle's `cordis.patch.yml` inserts both required rows automatically — `unreal-mcp-plugin` (this plugin's host side) and `dsh-unreal-mcp` (DSH's official MCP client, which ships with DSH). Requires DSH `>=0.2.0`.
+The bundle's `cordis.patch.yml` inserts both required rows automatically — `unreal-mcp-plugin` (this plugin's host side) and `dsh-unreal-mcp` (DSH's official MCP client, which ships with DSH). Requires DSH `>=0.2.0 <0.3.0-0 || >=0.3.0-rc.1`.
 
 ## Usage
 
