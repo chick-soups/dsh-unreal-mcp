@@ -17,12 +17,21 @@
 
 ## 安装
 
-将本插件作为 bundle 安装到 DSH 桌面 profile，并启用以下两个入口：
+本插件是一个普通的 DSH bundle，使用 DSH 自带的插件管理器安装：
 
-- `unreal-mcp-plugin` → 本插件宿主端（`@chick-soups/dsh-unreal-mcp`）
-- `dsh-unreal-mcp` → DSH 官方 MCP 客户端（`@deepseek-ai/dsh-mcp-client`）
+1. 打开 DSH 桌面端 → 设置 → 插件。
+2. 添加该 bundle，来源可以是已发布的包名（`@chick-soups/dsh-unreal-mcp`）、仓库地址（`github:chick-soups/dsh-unreal-mcp`），或本仓库的本地检出目录。
+3. 重启 DSH，让新的 patch 配置层在启动时生效。
 
-`cordis.patch.yml` 已包含这两行配置，正常情况下启用 bundle 即可自动接入。要求 DSH 版本 `>=0.2.0`。
+对于非 Electron 的 profile，CLI 也可以完成同样的安装：
+
+```sh
+dsh plugin --profile <profile> add github:chick-soups/dsh-unreal-mcp
+```
+
+Electron 应用独占 desktop profile；CLI 会拒绝针对它执行的任何命令，包括只读命令。桌面端请使用图形界面操作。
+
+bundle 的 `cordis.patch.yml` 会自动插入所需的两行配置：`unreal-mcp-plugin`（本插件宿主端）和 `dsh-unreal-mcp`（DSH 官方 MCP 客户端，随 DSH 一起提供）。要求 DSH 版本 `>=0.2.0`。
 
 ## 使用方法
 

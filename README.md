@@ -14,12 +14,21 @@ A DeepSeek Harness (DSH) plugin that connects the built-in MCP service of a loca
 - **Bilingual UI**: the interface supports Chinese and English, following DSH's language setting.
 ## Installation
 
-Install this plugin as a bundle into the DSH desktop profile and enable these two entries:
+The plugin is a normal DSH bundle. Install it with DSH's own plugin manager:
 
-- `unreal-mcp-plugin` → this plugin's host side (`@chick-soups/dsh-unreal-mcp`)
-- `dsh-unreal-mcp` → DSH's official MCP client (`@deepseek-ai/dsh-mcp-client`)
+1. Open DSH Desktop → Settings → Plugins.
+2. Add the bundle, pointing at either the published package name (`@chick-soups/dsh-unreal-mcp`), the repository (`github:chick-soups/dsh-unreal-mcp`), or a local checkout of this repo.
+3. Restart DSH so the new patch layer is composed at startup.
 
-`cordis.patch.yml` already contains both rows, so enabling the bundle normally wires everything up automatically. Requires DSH `>=0.2.0`.
+For non-Electron profiles the CLI does the same thing:
+
+```sh
+dsh plugin --profile <profile> add github:chick-soups/dsh-unreal-mcp
+```
+
+The Electron app owns the desktop profile; the CLI refuses every command against it, including read-only ones. Use the GUI for desktop.
+
+The bundle's `cordis.patch.yml` inserts both required rows automatically — `unreal-mcp-plugin` (this plugin's host side) and `dsh-unreal-mcp` (DSH's official MCP client, which ships with DSH). Requires DSH `>=0.2.0`.
 
 ## Usage
 
