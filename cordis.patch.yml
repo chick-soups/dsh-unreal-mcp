@@ -1,0 +1,22 @@
+# dsh-unreal-mcp — bundle patch layer
+#
+# Two rows:
+#   1. `unreal-mcp-plugin`  -> this package's Host half (lib/index.js). It adds
+#      the /dsh-unreal-mcp/settings HTTP route used by the settings page.
+#   2. `unreal-mcp-bridge`  -> the official MCP client bridge shipped by DSH.
+#      Its streamable-HTTP url points at the local Unreal MCP plugin and is
+#      overridden in the profile patch layer when the settings page saves.
+
+- insert:
+    - id: unreal-mcp-plugin
+      name: '@sunflower/dsh-unreal-mcp'
+    - id: dsh-unreal-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: unreal-mcp
+        transport: streamable-http
+        url: http://127.0.0.1:8000/mcp
+        # Let DSH start even when the Unreal Editor is not running yet. The
+        # client's built-in reconnect (default: enabled, 500ms backoff) then
+        # connects and syncs tools automatically once the editor comes up.
+        failOnStartupError: false

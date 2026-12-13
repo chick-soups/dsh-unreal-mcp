@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "虚幻MCP",
+    "description": "一个 DeepSeek Harness（DSH）插件，用于把本地 Unreal Engine 编辑器（5.8+）内置的 MCP 服务接入 DSH，让 AI 以 mcp__unreal-mcp__* 工具的形式调用虚幻引擎的编辑器、蓝图、序列器、Python 等工具集。"
+  }
+}
