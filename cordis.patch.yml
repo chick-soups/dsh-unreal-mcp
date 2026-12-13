@@ -9,7 +9,7 @@
 
 - insert:
     - id: unreal-mcp-plugin
-      name: '@sunflower/dsh-unreal-mcp'
+      name: '@chick-soups/dsh-unreal-mcp'
     - id: dsh-unreal-mcp
       name: '@deepseek-ai/dsh-mcp-client'
       config:
