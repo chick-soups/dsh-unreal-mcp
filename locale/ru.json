@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unreal MCP",
+    "description": "Плагин DeepSeek Harness (DSH), подключающий встроенную MCP-службу локального редактора Unreal Engine (5.8+) к DSH и позволяющий ИИ вызывать инструменты редактора, Blueprint, Sequencer и Python в виде инструментов mcp__unreal-mcp__*.",
+    "detail": "docs/readme/README_ru.md"
+  }
+}

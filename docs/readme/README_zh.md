@@ -1,6 +1,6 @@
 # dsh-unreal-mcp
 
-[English](../../README.md) | 简体中文
+[English](../../README.md) | 简体中文 | [日本語](README_ja.md) | [Español](README_es.md) | [Français](README_fr.md) | [Deutsch](README_de.md) | [Русский](README_ru.md) | [Português](README_pt.md)
 
 一个 DeepSeek Harness（DSH）插件，用于把本地 Unreal Engine 编辑器（5.8+）内置的 MCP 服务接入 DSH，让 AI 以 `mcp__unreal-mcp__*` 工具的形式调用虚幻引擎的编辑器、蓝图、序列器、Python 等工具集。
 
@@ -13,7 +13,7 @@
 - **连接状态探测**：实时显示目标地址、检查时间和运行状态（运行中 / 已停止）。
 - **一键重连**：保存设置后可立即重建 MCP 客户端连接，无需重启 DSH。
 - **开机容错**：在先启动DSH时，会在一定时间内自动尝试连接虚幻引擎的MCP服务，在这段时间内打开虚幻引擎，服务都能自动连接上。但如果间隔太久，可以通过重连按键发起连接。
-- **多语言**：界面支持中文与英文，跟随 DSH 的语言设置。
+- **多语言**：界面跟随 DSH 的语言设置，支持中文、英文、日语、西班牙语、法语、德语、俄语和葡萄牙语。
 
 ## 安装
 

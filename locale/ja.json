@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unreal MCP",
+    "description": "ローカルの Unreal Engine エディター（5.8+）に内蔵された MCP サービスを DeepSeek Harness (DSH) に接続し、AI が Unreal のエディター、ブループリント、シーケンサー、Python の各ツールセットを mcp__unreal-mcp__* ツールとして呼び出せるようにするプラグインです。",
+    "detail": "docs/readme/README_ja.md"
+  }
+}

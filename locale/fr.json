@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Unreal MCP",
+    "description": "Un plugin DeepSeek Harness (DSH) qui connecte le service MCP intégré d'un éditeur Unreal Engine local (5.8+) à DSH, permettant à l'IA d'appeler les outils d'édition, de blueprint, de séquencer et Python d'Unreal sous la forme d'outils mcp__unreal-mcp__*.",
+    "detail": "docs/readme/README_fr.md"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "@chick-soups/dsh-unreal-mcp",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -21,7 +21,7 @@
     "./package.json": "./package.json",
     "./locale/*.json": "./locale/*.json"
   },
-  "files": ["index.js", "lib", "cordis.patch.yml", "locale/*.json", "docs", "LICENSE"],
+  "files": ["index.js", "lib", "cordis.patch.yml", "locale/*.json", "docs", "README.md", "CHANGELOG.md", "LICENSE"],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
     "client": { "platform": "web" }

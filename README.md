@@ -1,6 +1,6 @@
 # dsh-unreal-mcp
 
-English | [简体中文](docs/readme/README_zh.md)
+English | [简体中文](docs/readme/README_zh.md) | [日本語](docs/readme/README_ja.md) | [Español](docs/readme/README_es.md) | [Français](docs/readme/README_fr.md) | [Deutsch](docs/readme/README_de.md) | [Русский](docs/readme/README_ru.md) | [Português](docs/readme/README_pt.md)
 
 A DeepSeek Harness (DSH) plugin that connects the built-in MCP service of a local Unreal Engine editor (5.8+) to DSH, letting AI call Unreal's editor, blueprint, sequencer and Python toolsets as `mcp__unreal-mcp__*` tools.
 
@@ -11,7 +11,7 @@ A DeepSeek Harness (DSH) plugin that connects the built-in MCP service of a loca
 - **Connection status probe**: shows the target address, check time and running state (running / stopped) in real time.
 - **One-click reconnect**: rebuild the MCP client connection right after saving, no DSH restart needed.
 - **Startup tolerance**: when DSH is launched first, it automatically attempts to connect to Unreal Engine's MCP service within a certain period of time — as long as you open Unreal Engine within that window, the service connects automatically. If the gap is too long, you can initiate a connection with the **Reconnect now** button.
-- **Bilingual UI**: the interface supports Chinese and English, following DSH's language setting.
+- **Multi-language UI**: the interface follows DSH's language setting and supports Chinese, English, Japanese, Spanish, French, German, Russian and Portuguese.
 ## Installation
 
 The plugin is a normal DSH bundle. Install it with DSH's own plugin manager:
